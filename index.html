@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Simulador interativo de Paradigmas das Linguagens de Programação — Live 1" />
+  <title>Paradigmas das Linguagens de Programação | Simulador</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+</head>
+<body>
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+          <img src="assets/logo.png" alt="Rodrigo Braga Tere" class="brand-logo" />
+          <span class="brand-text d-none d-md-inline">Paradigmas LP</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="#origem">Origem</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Paradigmas</a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="#imperativo">Imperativo</a></li>
+                <li><a class="dropdown-item" href="#estruturado">Estruturado</a></li>
+                <li><a class="dropdown-item" href="#oo">Orientado a Objetos</a></li>
+                <li><a class="dropdown-item" href="#logico">Lógico</a></li>
+                <li><a class="dropdown-item" href="#concorrencia">Concorrência</a></li>
+                <li><a class="dropdown-item" href="#hibrido">Híbrido</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#pratica">Prática</a></li>
+            <li class="nav-item"><a class="nav-link btn-nav" href="#quiz">Quiz</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero-section">
+      <div class="hero-glow"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center min-vh-75 py-5">
+          <div class="col-lg-7">
+            <h1 class="hero-title">Paradigmas das<br /><span>Linguagens de Programação</span></h1>
+            <p class="hero-lead">
+              Simulador interativo para estudar como pensamos com código:
+              controle, estrutura, objetos, lógica, reatividade e multiparadigma.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#origem" class="btn btn-accent btn-lg">Começar estudo</a>
+              <a href="#quiz" class="btn btn-outline-light btn-lg">Fazer quiz</a>
+            </div>
+            <div class="progress-study mt-5">
+              <div class="d-flex justify-content-between small mb-2">
+                <span>Progresso do estudo</span>
+                <span id="progressLabel">0%</span>
+              </div>
+              <div class="progress">
+                <div id="progressBar" class="progress-bar" style="width:0%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5 mt-5 mt-lg-0">
+            <div class="hero-panel">
+              <h2 class="h5 mb-3">Mapa rápido</h2>
+              <div class="map-grid">
+                <a href="#imperativo" class="map-card" data-track="imperativo"><i class="bi bi-terminal"></i><span>Imperativo</span></a>
+                <a href="#estruturado" class="map-card" data-track="estruturado"><i class="bi bi-diagram-3"></i><span>Estruturado</span></a>
+                <a href="#oo" class="map-card" data-track="oo"><i class="bi bi-boxes"></i><span>OO</span></a>
+                <a href="#logico" class="map-card" data-track="logico"><i class="bi bi-lightbulb"></i><span>Lógico</span></a>
+                <a href="#concorrencia" class="map-card" data-track="concorrencia"><i class="bi bi-lightning-charge"></i><span>Reativo</span></a>
+                <a href="#hibrido" class="map-card" data-track="hibrido"><i class="bi bi-layers"></i><span>Híbrido</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORIGEM -->
+    <section id="origem" class="section-block" data-section="origem">
+      <div class="container">
+        <div class="section-head">
+          <span class="badge-mod">01</span>
+          <h2>Computação como linguagem: a origem dos paradigmas</h2>
+          <p>A disciplina oferece uma visão crítica e histórica de como a programação molda a computação — não só como técnica, mas como linguagem e modelo mental.</p>
+        </div>
+
+        <div class="row g-4 mb-5">
+          <div class="col-md-6 col-xl-3">
+            <article class="info-card h-100">
+              <div class="info-num">1</div>
+              <h3>Computação como linguagem</h3>
+              <p>Programar é pensar com estruturas e símbolos. Código comunica intenções, não apenas instrui a máquina.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="info-card h-100">
+              <div class="info-num">2</div>
+              <h3>O que é um paradigma?</h3>
+              <p><strong>Paradigma</strong> = modelo mental. <strong>Linguagem</strong> = implementação técnica. <strong>Família</strong> = herança compartilhada (ex.: ALGOL).</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="info-card h-100">
+              <div class="info-num">3</div>
+              <h3>Óculos conceituais</h3>
+              <ul class="mb-0 ps-3">
+                <li>Imperativo → controle</li>
+                <li>Funcional → composição</li>
+                <li>OO → metáfora organizacional</li>
+                <li>Lógico → inferência</li>
+              </ul>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="info-card h-100">
+              <div class="info-num">4</div>
+              <h3>IA já programa?</h3>
+              <p>A IA gera código por padrões. O humano ainda interpreta e ajusta os paradigmas ocultos por trás das soluções.</p>
+            </article>
+          </div>
+        </div>
+
+        <h3 class="h5 mb-3 text-accent">Linha do tempo interativa</h3>
+        <div class="timeline" id="timeline">
+          <button type="button" class="timeline-item active" data-year="1936">
+            <span class="ty">1936</span><span class="tn">Turing</span>
+          </button>
+          <button type="button" class="timeline-item" data-year="1957">
+            <span class="ty">1957</span><span class="tn">Fortran</span>
+          </button>
+          <button type="button" class="timeline-item" data-year="1960">
+            <span class="ty">1960</span><span class="tn">LISP</span>
+          </button>
+          <button type="button" class="timeline-item" data-year="1980">
+            <span class="ty">1970–80</span><span class="tn">OO</span>
+          </button>
+          <button type="button" class="timeline-item" data-year="1990">
+            <span class="ty">1980–90</span><span class="tn">Prolog</span>
+          </button>
+          <button type="button" class="timeline-item" data-year="2000">
+            <span class="ty">2000+</span><span class="tn">Multi</span>
+          </button>
+        </div>
+        <div id="timelineDetail" class="timeline-detail mt-3"></div>
+
+        <div class="sim-box mt-5">
+          <div class="sim-head">
+            <h3><i class="bi bi-calculator"></i> Comparador: somar 1 a 5</h3>
+            <p class="mb-0">O mesmo problema, três formas de pensar.</p>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="code-panel">
+                <div class="code-label">Pseudocódigo · Imperativo</div>
+                <pre><code>soma = 0
+para i = 1 até 5
+  soma = soma + i
+imprima soma</code></pre>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="code-panel">
+                <div class="code-label">SQL · Declarativo</div>
+                <pre><code>SELECT SUM(n)
+FROM numeros
+WHERE n BETWEEN 1 AND 5;</code></pre>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="code-panel">
+                <div class="code-label">Funcional · Composição</div>
+                <pre><code>sum [1..5]</code></pre>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="btn btn-accent mt-3" id="btnSumDemo">Executar mentalmente → ver resultado</button>
+          <div id="sumDemoResult" class="sim-result mt-3 d-none"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPERATIVO -->
+    <section id="imperativo" class="section-block alt" data-section="imperativo">
+      <div class="container">
+        <div class="section-head">
+          <span class="badge-mod">02</span>
+          <h2>Paradigma Imperativo: a era do controle</h2>
+          <p>Um dos mais antigos e predominantes. A lógica apoia-se em três pilares: <strong>comando</strong>, <strong>estado</strong> e <strong>sequência</strong> — como uma receita na arquitetura de Von Neumann.</p>
+        </div>
+
+        <div class="row g-4 mb-4">
+          <div class="col-md-4">
+            <article class="info-card h-100">
+              <h3><i class="bi bi-cursor-text"></i> Comando</h3>
+              <p>Instruções que alteram o fluxo: atribuições, laços, chamadas.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="info-card h-100">
+              <h3><i class="bi bi-memory"></i> Estado</h3>
+              <p>Conjunto de valores em variáveis e memória em um instante.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="info-card h-100">
+              <h3><i class="bi bi-list-ol"></i> Sequência</h3>
+              <p>Execução ordenada: o resultado depende do histórico de estados.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="sim-box">
+          <div class="sim-head">
+            <h3><i class="bi bi-table"></i> Simulador de tabela de estados</h3>
+            <p class="mb-0">Percorra passo a passo a soma de 1 a 5 e observe o estado mudar.</p>
+          </div>
+          <div class="code-panel mb-3">
+            <pre><code>1  variável soma = 0
+2  para i de 1 até 5 faça
+3      soma = soma + i
+4  fim
+5  imprima soma</code></pre>
+          </div>
+          <div class="d-flex flex-wrap gap-2 mb-3">
+            <button type="button" class="btn btn-accent" id="impStep">Próximo passo</button>
+            <button type="button" class="btn btn-outline-light" id="impReset">Reiniciar</button>
+            <button type="button" class="btn btn-outline-accent" id="impAuto">Autoplay</button>
+          </div>
+          <div class="table-responsive">
+            <table class="table table-dark table-bordered state-table mb-0">
+              <thead>
+                <tr><th>Passo</th><th>Linha</th><th>i</th><th>soma</th><th>Ação</th></tr>
+              </thead>
+              <tbody id="impTable"></tbody>
+            </table>
+          </div>
+          <p class="small text-muted mt-3 mb-0">Inspirado em Dijkstra (invariantes) e Hoare (pré/pós-condições): controle previsível do estado.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTRUTURADO -->
+    <section id="estruturado" class="section-block" data-section="estruturado">
+      <div class="container">
+        <div class="section-head">
+          <span class="badge-mod">03</span>
+          <h2>Paradigma Estruturado: lógica e modularidade</h2>
+          <p>Evoluiu do imperativo para programas mais claros. Três estruturas universais: <strong>sequência</strong>, <strong>seleção</strong> e <strong>repetição</strong>. Dijkstra: <em>goto considered harmful</em>. Teorema de Böhm-Jacopini: essas três bastam.</p>
+        </div>
+
+        <div class="row g-4 mb-4">
+          <div class="col-lg-4">
+            <article class="info-card h-100">
+              <h3>Funções e escopo</h3>
+              <p>Modularize em unidades coesas. Escopo controla visibilidade e reduz efeitos colaterais.</p>
+            </article>
+          </div>
+          <div class="col-lg-4">
+            <article class="info-card h-100">
+              <h3>Complexidade ciclomática</h3>
+              <p>Métrica de McCabe: estima caminhos lógicos e guia refatoração.</p>
+            </article>
+          </div>
+          <div class="col-lg-4">
+            <article class="info-card h-100">
+              <h3>Refatorar com propósito</h3>
+              <p>Reorganize para legibilidade e testabilidade sem mudar a lógica — reduza dívida técnica.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="sim-box">
+          <div class="sim-head">
+            <h3><i class="bi bi-flowchart"></i> Construtor de fluxo estruturado</h3>
+            <p class="mb-0">Monte o caminho e calcule a complexidade ciclomática (V(G) ≈ decisões + 1).</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-5">
+              <label class="form-label">Quantas decisões (if / while)?</label>
+              <input type="range" class="form-range" id="ccRange" min="0" max="8" value="2" />
+              <div class="d-flex justify-content-between small text-muted"><span>0</span><span id="ccVal">2</span><span>8</span></div>
+              <div id="ccResult" class="sim-result mt-3"></div>
+              <div class="flow-legend mt-3">
+                <span class="chip">Sequência</span>
+                <span class="chip">Seleção</span>
+                <span class="chip">Repetição</span>
+              </div>
+            </div>
+            <div class="col-md-7">
+              <div class="flow-canvas" id="flowCanvas" aria-label="Fluxograma ilustrativo"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OO -->
+    <section id="oo" class="section-block alt" data-section="oo">
+      <div class="container">
+        <div class="section-head">
+          <span class="badge-mod">04</span>
+          <h2>Paradigma Orientado a Objetos: o mundo em classes</h2>
+          <p>Surgiu com Simula 67 e consolidou-se com Smalltalk, C++, Java. Modela o sistema como objetos que encapsulam estado e comportamento.</p>
+        </div>
+
+        <div class="row g-4 mb-4">
+          <div class="col-md-6 col-xl-3">
+            <article class="info-card h-100"><h3>Metáfora organizacional</h3><p>Objetos = atributos + métodos. Patterns: Singleton, Observer, Strategy.</p></article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="info-card h-100"><h3>Abstração &amp; Encapsulamento</h3><p>Essencial vs. detalhe. Acesso controlado via interface — coesão ↑, acoplamento ↓.</p></article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="info-card h-100"><h3>Herança &amp; Polimorfismo</h3><p>Reúso e comportamentos distintos. Princípio de Liskov (LSP).</p></article>
+          </div>
+          <div class="col-md-6 col-xl-3">
+            <article class="info-card h-100"><h3>IA × arquitetura</h3><p>GenAI gera OO, mas pode ignorar SOLID. Critério humano ainda é essencial.</p></article>
+          </div>
+        </div>
+
+        <div class="sim-box">
+          <div class="sim-head">
+            <h3><i class="bi bi-diagram-2"></i> Explorador UML · Carro</h3>
+            <p class="mb-0">Instancie, herde e invoque métodos polimórficos.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-lg-5">
+              <div class="uml-card">
+                <div class="uml-title">Carro</div>
+                <div class="uml-body">
+                  − marca: string<br />− modelo: string<br />− ano: number<br />− ligado: boolean
+                </div>
+                <div class="uml-body">
+                  + ligar()<br />+ acelerar()<br />+ info()
+                </div>
+              </div>
+              <div class="uml-card mt-3 child">
+                <div class="uml-title">CarroElétrico ▷ Carro</div>
+                <div class="uml-body">− bateria: number</div>
+                <div class="uml-body">+ carregarBateria()<br />+ acelerar() <em>override</em></div>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <button type="button" class="btn btn-accent" id="ooNew">new Carro()</button>
+                <button type="button" class="btn btn-accent" id="ooNewE">new CarroElétrico()</button>
+                <button type="button" class="btn btn-outline-light" id="ooLigar">ligar()</button>
+                <button type="button" class="btn btn-outline-light" id="ooAcelerar">acelerar()</button>
+                <button type="button" class="btn btn-outline-light" id="ooCarregar">carregarBateria()</button>
+              </div>
+              <div id="ooConsole" class="console-panel"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGICO -->
+    <section id="logico" class="section-block" data-section="logico">
+      <div class="container">
+        <div class="section-head">
+          <span class="badge-mod">05</span>
+          <h2>Paradigma Lógico: pensar declarativamente</h2>
+          <p>Baseado em lógica de predicados. Você descreve <strong>o que</strong> é verdade (fatos e regras); o motor de inferência encontra as soluções — como no Prolog.</p>
+        </div>
+
+        <div class="sim-box">
+          <div class="sim-head">
+            <h3><i class="bi bi-cpu"></i> Mini motor Prolog</h3>
+            <p class="mb-0">Consulte a base de fatos familiares ou a base de animais da prática.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <div class="code-panel">
+                <div class="code-label">Base de conhecimento</div>
+                <pre id="prologBase"><code>pai(joao, maria).
+pai(maria, ana).
+avo(X, Y) :- pai(X, Z), pai(Z, Y).
+
+animal(gato).
+animal(cao).
+tem_pelo(gato).
+tem_pelo(cao).
+mamifero(X) :- animal(X), tem_pelo(X).</code></pre>
+              </div>
+              <div class="d-flex flex-wrap gap-2 mt-3">
+                <button type="button" class="btn btn-sm btn-outline-accent query-chip" data-q="avo(joao, ana).">?- avo(joao, ana).</button>
+                <button type="button" class="btn btn-sm btn-outline-accent query-chip" data-q="mamifero(gato).">?- mamifero(gato).</button>
+                <button type="button" class="btn btn-sm btn-outline-accent query-chip" data-q="pai(joao, X).">?- pai(joao, X).</button>
+                <button type="button" class="btn btn-sm btn-outline-accent query-chip" data-q="mamifero(X).">?- mamifero(X).</button>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <label class="form-label" for="prologQuery">Consulta</label>
+              <div class="input-group mb-3">
+                <span class="input-group-text">?-</span>
+                <input type="text" class="form-control" id="prologQuery" value="avo(joao, ana)." />
+                <button class="btn btn-accent" type="button" id="prologRun">Inferir</button>
+              </div>
+              <div id="prologOut" class="console-panel"></div>
+              <p class="small text-muted mt-3">Diferença-chave: não descrevemos laços — expressamos relações. O sistema aplica regras aos fatos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONCORRENCIA -->
+    <section id="concorrencia" class="section-block alt" data-section="concorrencia">
+      <div class="container">
+        <div class="section-head">
+          <span class="badge-mod">06</span>
+          <h2>Concorrência, eventos e reatividade</h2>
+          <p>Sistemas modernos precisam lidar com tarefas simultâneas ou assíncronas: GUIs, web, sensores, streams.</p>
+        </div>
+
+        <div class="row g-4 mb-4">
+          <div class="col-md-4">
+            <article class="info-card h-100">
+              <h3>Concorrência × Paralelismo</h3>
+              <p><strong>Concorrência:</strong> tarefas intercaladas. <strong>Paralelismo:</strong> ao mesmo tempo em núcleos distintos. Desafio: sincronização e race conditions.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="info-card h-100">
+              <h3>Orientado a eventos</h3>
+              <p>Fluxo guiado por cliques, mensagens, sensores. Modelo de Atores (Erlang, Akka).</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="info-card h-100">
+              <h3>Reativo</h3>
+              <p>Streams e propagação de mudanças (React, RxJS): o estado atualiza observadores automaticamente.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="sim-box">
+          <div class="sim-head">
+            <h3><i class="bi bi-stopwatch"></i> Simulador: clique → countdown reativo</h3>
+            <p class="mb-0">Evento dispara o contador; a interface observa e reage a cada segundo.</p>
+          </div>
+          <div class="row align-items-center g-4">
+            <div class="col-md-4 text-center">
+              <div class="countdown-display" id="countdownVal">—</div>
+              <button type="button" class="btn btn-accent btn-lg mt-3" id="btnCountdown">Clique para iniciar (10→0)</button>
+              <button type="button" class="btn btn-outline-light mt-2" id="btnCountdownStop">Parar</button>
+            </div>
+            <div class="col-md-8">
+              <div class="flow-mini">
+                <span class="node">Evento (click)</span>
+                <span class="arrow">→</span>
+                <span class="node">Contador</span>
+                <span class="arrow">→</span>
+                <span class="node">Observers / UI</span>
+              </div>
+              <div id="eventLog" class="console-panel mt-3"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIBRIDO -->
+    <section id="hibrido" class="section-block" data-section="hibrido">
+      <div class="container">
+        <div class="section-head">
+          <span class="badge-mod">07</span>
+          <h2>Paradigmas híbridos e multiparadigma</h2>
+          <p>Poucas linguagens são “puras”. Python, JavaScript e Scala combinam estilos — escolha o modelo mental certo para o problema.</p>
+        </div>
+
+        <div class="row g-3 mb-4">
+          <div class="col-md-4"><article class="info-card h-100"><h3>Python</h3><p>Imperativo + OO + funcional (lambda, map, filter).</p></article></div>
+          <div class="col-md-4"><article class="info-card h-100"><h3>JavaScript</h3><p>Eventos, OO prototípica, funcional e reativo.</p></article></div>
+          <div class="col-md-4"><article class="info-card h-100"><h3>Scala</h3><p>OO + funcional — forte em sistemas distribuídos.</p></article></div>
+        </div>
+
+        <div class="sim-box">
+          <div class="sim-head">
+            <h3><i class="bi bi-code-slash"></i> Mesmo problema, três estilos</h3>
+            <p class="mb-0">Soma dos quadrados dos pares em <code>[1,2,3,4,5,6]</code>.</p>
+          </div>
+          <ul class="nav nav-pills mb-3" id="styleTabs" role="tablist">
+            <li class="nav-item"><button class="nav-link active" data-style="imp" type="button">Imperativo</button></li>
+            <li class="nav-item"><button class="nav-link" data-style="fun" type="button">Funcional</button></li>
+            <li class="nav-item"><button class="nav-link" data-style="oop" type="button">Orientado a Objetos</button></li>
+          </ul>
+          <pre class="code-panel" id="styleCode"></pre>
+          <button type="button" class="btn btn-accent mt-3" id="btnRunStyle">Executar estilo</button>
+          <div id="styleResult" class="sim-result mt-3 d-none"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRATICA -->
+    <section id="pratica" class="section-block alt" data-section="pratica">
+      <div class="container">
+        <div class="section-head">
+          <span class="badge-mod">08</span>
+          <h2>Prática guiada</h2>
+          <p>Exercícios sugeridos na Live — marque o que já fez para registrar seu progresso.</p>
+        </div>
+        <div class="row g-3" id="checklist">
+          <div class="col-md-6">
+            <label class="check-card">
+              <input type="checkbox" data-task="t1" />
+              <span>
+                <strong>Imperativo</strong> — média de 3 números em pseudocódigo + tabela de estados.
+              </span>
+            </label>
+          </div>
+          <div class="col-md-6">
+            <label class="check-card">
+              <input type="checkbox" data-task="t2" />
+              <span>
+                <strong>Estruturado</strong> — fluxograma da média de uma lista e complexidade ciclomática.
+              </span>
+            </label>
+          </div>
+          <div class="col-md-6">
+            <label class="check-card">
+              <input type="checkbox" data-task="t3" />
+              <span>
+                <strong>OO</strong> — modele uma hierarquia própria (além de Carro) com herança.
+              </span>
+            </label>
+          </div>
+          <div class="col-md-6">
+            <label class="check-card">
+              <input type="checkbox" data-task="t4" />
+              <span>
+                <strong>Lógico</strong> — base de animais + regra <code>mamifero/1</code> e explique a diferença do laço.
+              </span>
+            </label>
+          </div>
+          <div class="col-md-6">
+            <label class="check-card">
+              <input type="checkbox" data-task="t5" />
+              <span>
+                <strong>Reativo</strong> — descreva um botão que inicia countdown em modelo de eventos.
+              </span>
+            </label>
+          </div>
+          <div class="col-md-6">
+            <label class="check-card">
+              <input type="checkbox" data-task="t6" />
+              <span>
+                <strong>Híbrido</strong> — compare legibilidade dos 3 estilos da soma dos quadrados pares.
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-4">
+          <div class="col-lg-6">
+            <div class="info-card h-100">
+              <h3><i class="bi bi-github"></i> GitHub da disciplina</h3>
+              <a class="link-accent" href="https://github.com/FaculdadeDescomplica/Paradigmas-das-Linguagens-de-Programacao" target="_blank" rel="noopener">FaculdadeDescomplica / Paradigmas-das-Linguagens-de-Programacao</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="info-card h-100">
+              <h3><i class="bi bi-journal-text"></i> Feedback da Live</h3>
+              <a class="link-accent" href="https://docs.google.com/forms/d/e/1FAIpQLSd7qQYQg-a8_fzSCrfSB1gA_M4tQ9pXxzYUPZOjrM_4PAe8VQ/viewform" target="_blank" rel="noopener">Avaliação da Live — aluno</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz" class="section-block" data-section="quiz">
+      <div class="container">
+        <div class="section-head">
+          <span class="badge-mod">09</span>
+          <h2>Quiz interativo</h2>
+          <p>Teste sua compreensão dos paradigmas. Feedback imediato após cada resposta.</p>
+        </div>
+        <div class="sim-box">
+          <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+            <span id="quizProgress" class="text-muted">Pergunta 1 de 8</span>
+            <span id="quizScore" class="badge text-bg-success">Acertos: 0</span>
+          </div>
+          <div id="quizCard">
+            <h3 id="quizQuestion" class="h5 mb-3"></h3>
+            <div id="quizOptions" class="d-grid gap-2"></div>
+            <div id="quizFeedback" class="sim-result mt-3 d-none"></div>
+            <button type="button" class="btn btn-accent mt-3 d-none" id="quizNext">Próxima</button>
+            <button type="button" class="btn btn-outline-light mt-3 d-none" id="quizRestart">Refazer quiz</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REFS -->
+    <section id="refs" class="section-block alt pb-5">
+      <div class="container">
+        <div class="section-head">
+          <span class="badge-mod">10</span>
+          <h2>Referências e bônus</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="info-card h-100">
+              <h3>Leituras</h3>
+              <ul class="small ps-3 mb-0">
+                <li>Sebesta — Concepts of Programming Languages</li>
+                <li>Abelson &amp; Sussman — SICP</li>
+                <li>Dijkstra — Structured Programming</li>
+                <li>Gamma et al. — Design Patterns</li>
+                <li>Sterling &amp; Shapiro — The Art of Prolog</li>
+                <li>Petzold — The Annotated Turing</li>
+              </ul>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="info-card h-100">
+              <h3>Filmes sugeridos</h3>
+              <ul class="small ps-3 mb-0">
+                <li>The Imitation Game (2014)</li>
+                <li>Hackers (1995)</li>
+                <li>Pirates of Silicon Valley</li>
+                <li>Ex Machina (2014)</li>
+                <li>Her (2013)</li>
+                <li>The Social Network</li>
+              </ul>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="info-card h-100">
+              <h3>Professor da Live</h3>
+              <p class="small mb-2">Material baseado em — Paradigmas das Linguagens de Programação.</p>
+              <p class="small mb-0">
+                Rodrigo Braga ·
+                <a class="link-accent" href="https://www.linkedin.com/in/rodrigobragatere" target="_blank" rel="noopener">LinkedIn</a> ·
+                <a class="link-accent" href="https://www.rodrigobragatere.com" target="_blank" rel="noopener">Site</a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 py-4">
+      <div class="d-flex align-items-center gap-2">
+        <img src="assets/logo.png" alt="" class="footer-logo" />
+        <span>© <span id="year"></span> @rodrigoBraga — Todos os direitos reservados</span>
+      </div>
+      <div class="small text-muted">Simulador PLP · HTML5 · CSS · JavaScript · Bootstrap</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
